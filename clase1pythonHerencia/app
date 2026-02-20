@@ -1,0 +1,25 @@
+import Animal
+from Animal import Animal
+from Felino import Felino
+from zoo import zoo
+
+#ob=Animal("pantera")
+#ob1=Animal("gato")
+#ob1.setNombre("Lince")
+#print(ob1.getNombre())
+#e1=Felino("Felino", "Leon")
+#print(e1.getNombre())
+#print(e1.getEspecie())
+gato1=Felino("Felino", "tigre")
+gato2=Felino("Felino", "tigre")
+z1=zoo("udec")
+z1.addFelino(gato1)
+z1.addFelino(gato2)
+#print(z1.verGatos())
+for ob in z1.verGatos():
+    print(ob.getEspecie)
+
+del z1
+print(type(gato1))
+
+
