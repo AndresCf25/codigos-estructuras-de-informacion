@@ -19,6 +19,8 @@ z1.addFelino(gato2)
 for ob in z1.verGatos():
     print(ob.getEspecie)
 
+zz=Fabrica("minitoy")
+
 del z1
 print(type(gato1))
 
